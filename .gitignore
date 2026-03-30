@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+user_cache.json
+venv/
+alerts.log
+.claude/
+.agents/

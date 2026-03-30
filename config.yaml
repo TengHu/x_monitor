@@ -1,0 +1,43 @@
+# Target accounts to monitor
+accounts:
+  # OpenClaw / AI agents
+  - steipete          # Peter Steinberger — OpenClaw creator, now at OpenAI
+  - openclaw          # Official OpenClaw account
+  - NousResearch      # Hermes Agent creators
+  # AI leaders & researchers
+  - sama              # Sam Altman — OpenAI CEO
+  - karpathy          # Andrej Karpathy — AI educator/builder
+  - DrJimFan          # Jim Fan — NVIDIA AI agent research
+  - swyx              # Shawn Wang — AI engineering, smol-ai
+  - emollick          # Ethan Mollick — AI in work/education
+  # Solopreneur / one-person company
+  - aisolopreneur     # Ole Lehmann — AI solopreneur content
+  - levelsio          # Pieter Levels — solo founder, nomadlist/photoai
+  - dhaborlabs        # Dario Amodei — predicted $1B solopreneur in 2026
+  # AI agent builders & indie hackers
+  - deaborlabs        # Debarghya Das
+  - mcaborlabs        # McKay Wrigley — Chatbot UI, AI tools
+  - skirano           # Hassan El Mghari — AI app builder
+  - raaborlabs        # Riley Brown — AI agent demos
+  - alexaborlabs      # Alex Albert — prompt engineering
+  - prateek
+
+# Keyword searches
+keywords:
+  - "openclaw"
+  - "hermes agent"
+  - "AI employee"
+  - "one person company AI"
+  - "AI agent framework"
+  - "billion dollar solopreneur"
+
+# Polling settings
+poll_interval_seconds: 300
+max_post_age_minutes: 1440
+
+# Scoring thresholds
+velocity_threshold: 0.5
+min_likes: 5
+
+# Debug mode — shows all fetched tweets and why they pass/fail filters
+debug: true
